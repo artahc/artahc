@@ -4,8 +4,9 @@ I am a **Software Engineer** with 4 years of professional experience, specializi
 My primary expertise is Flutter and Android development, with a focus on delivering efficient, reliable, and user-centric solutions.  
 
 Beyond mobile, I occasionally explore the backend side with Go, learning how to design and implement reliable APIs and services.  
+I also have a strong interest in practical software solutions that address **real-world problems**, and I enjoy discussing ideas that bridge innovation with everyday usability.  
 
-I also love tinkering with ✨IoT projects✨, experimenting with hardware, and connecting the physical world with software solutions.  
+Currently having fun tinkering with ✨IoT projects✨, experimenting with hardware, and connecting the physical world with software solutions.  
 
 ## 🧑🏼‍🔬 Currently Exploring...  
 - **Matter for IoT & Smart Home**  
